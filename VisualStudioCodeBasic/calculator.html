@@ -1,0 +1,51 @@
+<html>
+    <head> 
+        <h1>Calculator</h1>
+    </head>
+
+    <body> 
+      <input id="val1"/>
+      <input id="val2"/>
+      <br>
+      <br>
+      <button id="addBtn">Add</button>
+      <button id="subBtn">Subtract</button>
+      <button id="mulBtn">Multiply</button>
+      <button id="divBtn">Divide</button>
+      <p id="result"> </p>
+    </body>
+
+    <script> 
+        function add(){
+            let v1=document.getElementById("val1").value;
+            let v2=document.getElementById("val2").value;
+            let sum=parseInt(v1)+parseInt(v2);
+            document.getElementById("result").innerHTML="Result: "+sum;
+        }
+        document.getElementById("addBtn").onclick=add;
+        
+        function subtract(){
+            let v1=document.getElementById("val1").value;
+            let v2=document.getElementById("val2").value;
+            let sub=parseInt(v1)-parseInt(v2);
+            document.getElementById("result").innerHTML="Result: "+sub;
+        }
+        document.getElementById("subBtn").onclick=subtract;
+
+        function multiply(){
+            let v1=document.getElementById("val1").value;
+            let v2=document.getElementById("val2").value;
+            let mul=parseInt(v1)*parseInt(v2);
+            document.getElementById("result").innerHTML="Result: "+mul;
+        }
+        document.getElementById("mulBtn").onclick=multiply;
+
+        function divide(){
+            let v1=document.getElementById("val1").value;
+            let v2=document.getElementById("val2").value;
+            let div=parseInt(v1)/parseInt(v2);
+            document.getElementById("result").innerHTML="Result: "+div;
+        }
+        document.getElementById("divBtn").onclick=divide;
+      </script>
+</html>
